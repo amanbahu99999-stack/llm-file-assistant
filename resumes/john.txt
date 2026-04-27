@@ -1,0 +1,4 @@
+John Doe
+Python Developer
+Skills: Python, SQL, Flask
+Experience: 2 years backend development

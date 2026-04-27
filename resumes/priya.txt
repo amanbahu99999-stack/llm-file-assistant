@@ -1,0 +1,4 @@
+Priya Sharma
+Frontend Developer
+Skills: JavaScript, React, CSS
+Experience: 1 year frontend development

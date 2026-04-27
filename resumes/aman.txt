@@ -1,0 +1,4 @@
+Aman Kumar
+Full Stack Developer
+Skills: Python, React, Node.js
+Experience: Internship projects
